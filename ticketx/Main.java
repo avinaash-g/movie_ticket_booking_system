@@ -37,7 +37,7 @@ public class Main {
                     while (loggedIn) {
 
                         System.out.println("\n========== USER MENU ==========");
-                        System.out.println("1.  View Movies");
+                        System.out.println("1.  Show All Movies");
                         System.out.println("2.  Search Movies");
                         System.out.println("3.  Movie Recommendations");
                         System.out.println("4.  Book Tickets");
